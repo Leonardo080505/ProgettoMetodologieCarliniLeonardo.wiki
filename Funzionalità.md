@@ -1,6 +1,6 @@
 # ⚙️ Funzionalità del Sistema
 
-Questa sezione descrive nel dettaglio tutte le funzionalità ed i sistemi di gioco implementati nell'applicazione **Cyberpunk Network Hacker**.
+Questa sezione descrive nel dettaglio tutte le funzionalità ed i sistemi di gioco implementati nell'applicazione **Network Hacker**.
 
 ---
 
