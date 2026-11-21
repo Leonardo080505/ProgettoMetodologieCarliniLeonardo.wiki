@@ -1,0 +1,4 @@
+Questo spazio contiene la documentazione tecnica e architetturale del progetto RPG, sviluppato per il corso di Metodologie di Programmazione Modellazione e Gestione della Conoscenza (MPGC). L'applicazione è un gioco di ruolo dove il giocatore impersona un hacker che deve esplorare una rete di 13 nodi, violare server dati per incrementare la propria abilità, evitare trappole ed infiltrarsi fino a violare il Mainframe Riservato.
+
+Indice:
+* Funionalità
