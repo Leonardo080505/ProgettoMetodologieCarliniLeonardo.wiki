@@ -2,3 +2,4 @@ Questo spazio contiene la documentazione tecnica e architetturale del progetto R
 
 Indice:
 * [Funzionalità](https://github.com/Leonardo080505/ProgettoMetodologieCarliniLeonardo/wiki/Funzionalit%C3%A0)
+* [Struttura](https://github.com/Leonardo080505/ProgettoMetodologieCarliniLeonardo/wiki/Struttura)
