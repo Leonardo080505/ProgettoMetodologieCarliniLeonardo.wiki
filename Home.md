@@ -5,4 +5,5 @@ Indice:
 * [Struttura](https://github.com/Leonardo080505/ProgettoMetodologieCarliniLeonardo/wiki/Struttura)
 * [Responsabilità delle classi](https://github.com/Leonardo080505/ProgettoMetodologieCarliniLeonardo/wiki/Responsibilit%C3%A0-Delle-Classi)
 * [Persistenza dei dati](https://github.com/Leonardo080505/ProgettoMetodologieCarliniLeonardo/wiki/Persistenza-dei-dati)
-* [Sviluppi Futuri](url)
+* [Sviluppi Futuri](https://github.com/Leonardo080505/ProgettoMetodologieCarliniLeonardo/wiki/Sviluppi-Futuri)
+* [Utilizzo dell'IA](url)
