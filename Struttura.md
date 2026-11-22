@@ -1,14 +1,15 @@
+```
 it.unicam.cs.mpgc.rpg130572/
 │
-├── Main.java                             ← Entry point per l'esecuzione da console / terminale
+├── Main.java                             ← Entry point per l'esecuzione
 │
 ├── controller/
-│   └── GestorePartita.java               ← Coordinatore della logica di gioco (movimento, hacking, scansioni, vittoria/sconfitta)
+│   └── GestorePartita.java               ← Coordinatore della logica di gioco
 │
 ├── model/
-│   ├── Hacker.java                       ← Modello dell'agente giocabile (nickname, energia, livello abilità, posizione)
+│   ├── Hacker.java                       ← Modello dell'agente giocabile 
 │   ├── NodoRete.java                     ← Classe astratta base per tutti i nodi della rete di gioco
-│   ├── ServerDati.java                   ← Sottoclasse polimorfica di NodoRete (+2 abilità extra e dati di ricompensa)
+│   ├── ServerDati.java                   ← Sottoclasse polimorfica di NodoRete (+2 abilità extra)
 │   └── MappaRete.java                    ← Gestione del grafo di rete (mappa nodi e liste di adiacenza)
 │
 ├── persistence/
@@ -18,9 +19,9 @@ it.unicam.cs.mpgc.rpg130572/
 │   └── CaricatoreSalvataggioJson.java    ← Ripristino della partita salvata
 │
 └── view/
-    ├── AppJavaFX.java                    ← Interfaccia grafica principale JavaFX (GUI, schermata iniziale, log e comandi)
+    ├── AppJavaFX.java                    ← Interfaccia grafica principale
     └── MatrixCanvas.java                 ← Componente grafico per l'animazione di sfondo stile "Matrix Rain"
 
 src/main/resources/
-├── mappa.json                            ← File di configurazione JSON della rete (13 nodi e collegamenti)
-└── style.css                             ← Fogli in stile matrix per l'interfaccia grafica JavaFX
+└── mappa.json                            ← File di configurazione JSON della rete (13 nodi e collegamenti)
+```
