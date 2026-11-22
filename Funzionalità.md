@@ -5,7 +5,7 @@ Questa sezione descrive nel dettaglio tutte le funzionalità ed i sistemi di gio
 ---
 
 ## 👤 Inizializzazione dell'Hacker
-All'avvio di una nuova partita il sistema crea l'Hacker giocabile (**CyberZero**) con le seguenti statistiche base:
+All'avvio di una nuova partita il sistema crea l'Hacker giocabile con le seguenti statistiche base:
 - **Energia iniziale**: 100 / 100 (rappresenta la risorsa vitale dell'hacker)
 - **Livello Abilità iniziale**: 2 (necessario per violare i nodi di sicurezza pari o inferiore)
 - **Posizione iniziale**: `NODO_01` (Gateway d'Ingresso)
